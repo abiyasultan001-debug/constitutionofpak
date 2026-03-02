@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LexiCore | Pakistan's Knowledge & Legal Hub</title>
+    <meta name="description"
+        content="LexiCore is your ultimate destination for general knowledge and specialized legal advice on the Pakistan Constitution. Ask anything, anytime.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="stars"></div>
+
+    <nav id="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <span class="logo-accent">Lexi</span>Core
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#query">Ask Query</a></li>
+                <li><a href="#legal">Legal Portal</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <button class="btn-primary" id="getStartedNav">Join Portal</button>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="fade-in">Empowering Pakistani Minds with <span class="gradient-text">Instant Knowledge</span>
+                </h1>
+                <p class="fade-in-delay">The first premier platform for General Knowledge and Pakistan's Legal
+                    Constitution. Get your queries resolved in seconds.</p>
+                <div class="hero-actions fade-in-delay-2">
+                    <a href="#query" class="btn-primary">Start a Query</a>
+                    <a href="#legal" class="btn-secondary">Explore Constitution</a>
+                </div>
+            </div>
+            <div class="hero-visual fade-in">
+                <div class="glass-card main-visual">
+                    <div class="visual-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                    </div>
+                    <img src="hero-legal.png" alt="Legal and Knowledge concept" id="heroImage">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="query" class="query-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>The <span class="accent">Knowledge</span> Engine</h2>
+                <p>Ask anything about History, Science, or Daily Life.</p>
+            </div>
+
+            <div class="query-interface glass-card">
+                <div class="input-group">
+                    <input type="text" id="userQuery" placeholder="Type your general knowledge question here...">
+                    <button id="askBtn" class="btn-primary">Analyze Query</button>
+                </div>
+                <div id="queryResponse" class="response-area hidden">
+                    <div class="loader"></div>
+                    <div class="content"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="legal" class="legal-section">
+        <div class="container grid-2">
+            <div class="legal-visual">
+                <div class="orbit-container">
+                    <div class="orbit-center">
+                        <img src="flag-icon.png" alt="Pakistan Flag" class="flag-pulse">
+                    </div>
+                    <div class="orbit-item item-1">⚖️</div>
+                    <div class="orbit-item item-2">📜</div>
+                    <div class="orbit-item item-3">🏛️</div>
+                </div>
+            </div>
+            <div class="legal-text">
+                <h2>Pakistan <span class="gradient-text">Legal Constitution</span></h2>
+                <p>Dedicated access to civil rights, legal advice, and constitutional articles. We simplify the law for
+                    every citizen.</p>
+                <div class="legal-features">
+                    <div class="l-feature">
+                        <div class="icon">🔍</div>
+                        <div>
+                            <h4>Article Search</h4>
+                            <p>Direct lookup for any constitutional article.</p>
+                        </div>
+                    </div>
+                    <div class="l-feature">
+                        <div class="icon">🤝</div>
+                        <div>
+                            <h4>Legal Rights</h4>
+                            <p>Information on fundamental human rights in Pakistan.</p>
+                        </div>
+                    </div>
+                    <div class="l-feature">
+                        <div class="icon">💼</div>
+                        <div>
+                            <h4>Expert Guidance</h4>
+                            <p>Instant summaries for complex legal jargon.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-banner">
+        <div class="container grid-4">
+            <div class="stat-item">
+                <h3 class="counter" data-target="5000">0</h3>
+                <p>Articles Indexed</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="15000">0</h3>
+                <p>Queries Solved</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="100">0</h3>
+                <p>Legal Experts</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="24">0</h3>
+                <p>Help Availability</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="about">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <div class="logo"><span class="logo-accent">Lexi</span>Core</div>
+                <p>A flagship project born to bridge the gap between information and the citizens of Pakistan.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Connect</h4>
+                <div class="social-icons">
+                    <span>FB</span>
+                    <span>TW</span>
+                    <span>IG</span>
+                    <span>LN</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LexiCore Pakistan. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
